@@ -1,0 +1,543 @@
+{
+  "updated_at": "2026-11-18T06:40:06.917738+05:30",
+  "latest_mae": 11.23,
+  "latest_rmse": 18.13,
+  "latest_bias": -7.98,
+  "history_30d": [
+    {
+      "date": "2026-11-02",
+      "timestamp": "2026-11-02T15:31:46.093647+05:30",
+      "overall_mae": 0.0,
+      "overall_rmse": 0.0,
+      "overall_bias": 0.0,
+      "psi": {
+        "source_pm25_t": 5.5611
+      },
+      "city_mae": {}
+    },
+    {
+      "date": "2026-11-03",
+      "timestamp": "2026-11-03T18:30:00+05:30",
+      "overall_mae": 10.64,
+      "overall_rmse": 14.07,
+      "overall_bias": -8.28,
+      "psi": {
+        "source_pm25_t": 0.9661
+      },
+      "city_mae": {
+        "DEL": 19.53,
+        "AGR": 12.39,
+        "KNP": 19.77,
+        "LKO": 18.65,
+        "VAR": 14.53,
+        "PAT": 5.64,
+        "KOL": 8.76,
+        "PUN": 11.44,
+        "NSK": 7.95,
+        "CSN": 3.64,
+        "NAG": 9.74,
+        "BHO": 16.29,
+        "IND": 13.05,
+        "AHM": 2.11,
+        "BOM": 14.42,
+        "SUR": 15.7,
+        "HYD": 3.21,
+        "BLR": 8.03,
+        "MAA": 3.14,
+        "JAI": 4.88
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "timestamp": "2026-11-04T18:30:00+05:30",
+      "overall_mae": 17.05,
+      "overall_rmse": 24.55,
+      "overall_bias": -11.19,
+      "psi": {
+        "source_pm25_t": 0.9661
+      },
+      "city_mae": {
+        "DEL": 58.62,
+        "AGR": 57.15,
+        "KNP": 28.28,
+        "LKO": 19.83,
+        "VAR": 26.0,
+        "PAT": 14.84,
+        "KOL": 20.68,
+        "PUN": 24.05,
+        "NSK": 4.31,
+        "CSN": 4.64,
+        "NAG": 8.78,
+        "BHO": 11.26,
+        "IND": 14.86,
+        "AHM": 2.52,
+        "BOM": 3.33,
+        "SUR": 4.92,
+        "HYD": 2.83,
+        "BLR": 9.73,
+        "MAA": 5.84,
+        "JAI": 18.48
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "timestamp": "2026-11-05T18:30:00+05:30",
+      "overall_mae": 25.96,
+      "overall_rmse": 38.64,
+      "overall_bias": -21.4,
+      "psi": {
+        "source_pm25_t": 0.9661
+      },
+      "city_mae": {
+        "DEL": 65.31,
+        "AGR": 97.02,
+        "KNP": 70.42,
+        "LKO": 50.44,
+        "VAR": 42.29,
+        "PAT": 56.48,
+        "KOL": 22.48,
+        "PUN": 17.14,
+        "NSK": 12.15,
+        "CSN": 18.17,
+        "NAG": 12.1,
+        "BHO": 4.66,
+        "IND": 5.07,
+        "AHM": 7.04,
+        "BOM": 8.59,
+        "SUR": 11.51,
+        "HYD": 2.29,
+        "BLR": 3.41,
+        "MAA": 2.74,
+        "JAI": 9.89
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "timestamp": "2026-11-06T23:02:52.361963+05:30",
+      "overall_mae": 17.88,
+      "overall_rmse": 27.65,
+      "overall_bias": -13.62,
+      "psi": {
+        "source_pm25_t": 0.9661
+      },
+      "city_mae": {
+        "DEL": 47.82,
+        "AGR": 55.52,
+        "KNP": 39.49,
+        "LKO": 29.64,
+        "VAR": 27.6,
+        "PAT": 25.65,
+        "KOL": 17.31,
+        "PUN": 17.54,
+        "NSK": 8.14,
+        "CSN": 8.82,
+        "NAG": 10.2,
+        "BHO": 10.74,
+        "IND": 10.99,
+        "AHM": 3.89,
+        "BOM": 8.78,
+        "SUR": 10.71,
+        "HYD": 2.78,
+        "BLR": 7.06,
+        "MAA": 3.9,
+        "JAI": 11.08
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "timestamp": "2026-11-08T18:30:00+05:30",
+      "overall_mae": 16.28,
+      "overall_rmse": 24.75,
+      "overall_bias": -11.94,
+      "psi": {
+        "source_pm25_t": 0.8401
+      },
+      "city_mae": {
+        "DEL": 10.91,
+        "AGR": 44.69,
+        "KNP": 49.04,
+        "LKO": 49.58,
+        "VAR": 31.08,
+        "PAT": 23.87,
+        "KOL": 11.87,
+        "PUN": 2.48,
+        "NSK": 3.88,
+        "CSN": 8.26,
+        "NAG": 21.33,
+        "BHO": 7.74,
+        "IND": 7.03,
+        "AHM": 4.39,
+        "BOM": 10.8,
+        "HYD": 4.85,
+        "BLR": 4.93,
+        "MAA": 5.99,
+        "JAI": 6.62
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "timestamp": "2026-11-09T18:30:00+05:30",
+      "overall_mae": 11.31,
+      "overall_rmse": 15.79,
+      "overall_bias": -2.99,
+      "psi": {
+        "source_pm25_t": 0.8401
+      },
+      "city_mae": {
+        "DEL": 18.17,
+        "AGR": 15.46,
+        "KNP": 16.59,
+        "LKO": 17.26,
+        "VAR": 17.05,
+        "PAT": 18.81,
+        "KOL": 34.15,
+        "PUN": 6.68,
+        "NSK": 1.82,
+        "CSN": 4.42,
+        "NAG": 13.06,
+        "BHO": 4.12,
+        "IND": 2.71,
+        "AHM": 7.78,
+        "BOM": 11.44,
+        "HYD": 2.55,
+        "BLR": 9.21,
+        "MAA": 4.68,
+        "JAI": 8.88
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "timestamp": "2026-11-11T05:08:26.954073+05:30",
+      "overall_mae": 13.79,
+      "overall_rmse": 20.76,
+      "overall_bias": -7.47,
+      "psi": {
+        "source_pm25_t": 0.8401
+      },
+      "city_mae": {
+        "DEL": 14.54,
+        "AGR": 30.07,
+        "KNP": 32.81,
+        "LKO": 33.42,
+        "VAR": 24.06,
+        "PAT": 21.34,
+        "KOL": 23.01,
+        "PUN": 4.58,
+        "NSK": 2.85,
+        "CSN": 6.34,
+        "NAG": 17.19,
+        "BHO": 5.93,
+        "IND": 4.87,
+        "AHM": 6.09,
+        "BOM": 11.12,
+        "HYD": 3.7,
+        "BLR": 7.07,
+        "MAA": 5.33,
+        "JAI": 7.75
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "timestamp": "2026-11-12T18:30:00+05:30",
+      "overall_mae": 9.93,
+      "overall_rmse": 13.11,
+      "overall_bias": 1.06,
+      "psi": {
+        "source_pm25_t": 0.9326
+      },
+      "city_mae": {
+        "DEL": 10.41,
+        "AGR": 21.23,
+        "LKO": 23.14,
+        "VAR": 21.01,
+        "PAT": 14.81,
+        "KOL": 23.49,
+        "PUN": 4.47,
+        "NSK": 7.73,
+        "CSN": 3.27,
+        "NAG": 9.81,
+        "BHO": 4.88,
+        "IND": 4.93,
+        "AHM": 4.2,
+        "BOM": 3.62,
+        "HYD": 4.83,
+        "BLR": 3.55,
+        "MAA": 2.37,
+        "JAI": 10.97
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "timestamp": "2026-11-13T05:16:03.212083+05:30",
+      "overall_mae": 7.23,
+      "overall_rmse": 10.39,
+      "overall_bias": 0.57,
+      "psi": {
+        "source_pm25_t": 0.9326
+      },
+      "city_mae": {
+        "DEL": 8.4,
+        "AGR": 13.88,
+        "LKO": 16.58,
+        "VAR": 14.77,
+        "PAT": 10.07,
+        "KOL": 16.0,
+        "PUN": 3.67,
+        "NSK": 5.73,
+        "CSN": 2.22,
+        "NAG": 5.88,
+        "BHO": 4.41,
+        "IND": 4.08,
+        "AHM": 2.61,
+        "BOM": 4.49,
+        "HYD": 3.63,
+        "BLR": 3.97,
+        "MAA": 2.44,
+        "JAI": 7.22
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "timestamp": "2026-11-14T05:17:23.497243+05:30",
+      "overall_mae": 9.96,
+      "overall_rmse": 16.1,
+      "overall_bias": -4.0,
+      "psi": {
+        "source_pm25_t": 0.8089
+      },
+      "city_mae": {
+        "DEL": 12.77,
+        "AGR": 18.1,
+        "KNP": 17.13,
+        "LKO": 31.31,
+        "VAR": 23.22,
+        "PAT": 18.8,
+        "PUN": 4.1,
+        "NSK": 4.84,
+        "CSN": 3.08,
+        "NAG": 9.51,
+        "BHO": 5.05,
+        "IND": 5.78,
+        "AHM": 4.23,
+        "BOM": 4.15,
+        "SUR": 5.31,
+        "HYD": 5.8,
+        "BLR": 4.06,
+        "MAA": 3.86,
+        "JAI": 7.22
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "timestamp": "2026-11-15T04:10:26.931918+05:30",
+      "overall_mae": 11.98,
+      "overall_rmse": 19.45,
+      "overall_bias": -4.62,
+      "psi": {
+        "source_pm25_t": 0.721
+      },
+      "city_mae": {
+        "DEL": 14.57,
+        "AGR": 23.33,
+        "KNP": 19.43,
+        "LKO": 35.66,
+        "VAR": 23.2,
+        "PAT": 20.91,
+        "KOL": 22.12,
+        "PUN": 5.4,
+        "NSK": 5.26,
+        "CSN": 5.23,
+        "NAG": 9.52,
+        "BHO": 5.46,
+        "IND": 5.78,
+        "AHM": 5.31,
+        "BOM": 8.11,
+        "SUR": 9.26,
+        "HYD": 5.31,
+        "BLR": 6.18,
+        "MAA": 2.86,
+        "JAI": 8.83
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "timestamp": "2026-11-16T04:34:01.284763+05:30",
+      "overall_mae": 11.95,
+      "overall_rmse": 20.77,
+      "overall_bias": -5.47,
+      "psi": {
+        "source_pm25_t": 0.9856
+      },
+      "city_mae": {
+        "DEL": 15.35,
+        "AGR": 31.23,
+        "LKO": 34.91,
+        "KOL": 30.35,
+        "PUN": 7.71,
+        "NSK": 5.19,
+        "CSN": 5.73,
+        "NAG": 8.14,
+        "BHO": 6.16,
+        "IND": 5.82,
+        "AHM": 5.61,
+        "BOM": 12.95,
+        "SUR": 14.17,
+        "HYD": 4.66,
+        "BLR": 7.2,
+        "MAA": 2.51,
+        "JAI": 10.08
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "timestamp": "2026-11-17T07:27:34.005918+05:30",
+      "overall_mae": 14.04,
+      "overall_rmse": 23.72,
+      "overall_bias": -9.54,
+      "psi": {
+        "source_pm25_t": 0.5066
+      },
+      "city_mae": {
+        "DEL": 12.36,
+        "AGR": 28.51,
+        "KNP": 14.91,
+        "LKO": 23.79,
+        "VAR": 26.78,
+        "PAT": 41.5,
+        "KOL": 41.33,
+        "PUN": 8.18,
+        "NSK": 6.36,
+        "CSN": 6.6,
+        "NAG": 5.42,
+        "BHO": 7.89,
+        "IND": 5.75,
+        "AHM": 5.36,
+        "BOM": 15.2,
+        "HYD": 5.8,
+        "BLR": 8.44,
+        "MAA": 3.52,
+        "JAI": 11.06,
+        "SUR": 14.73
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "timestamp": "2026-11-18T06:40:06.281695+05:30",
+      "overall_mae": 11.23,
+      "overall_rmse": 18.13,
+      "overall_bias": -7.98,
+      "psi": {
+        "source_pm25_t": 0.6536
+      },
+      "city_mae": {
+        "DEL": 8.43,
+        "VAR": 29.78,
+        "PAT": 45.3,
+        "PUN": 8.37,
+        "NSK": 7.17,
+        "CSN": 4.92,
+        "NAG": 5.26,
+        "BHO": 9.48,
+        "IND": 7.89,
+        "AHM": 6.37,
+        "BOM": 13.73,
+        "SUR": 15.06,
+        "HYD": 5.24,
+        "BLR": 6.68,
+        "MAA": 4.72,
+        "JAI": 10.09,
+        "KNP": 12.41
+      }
+    }
+  ],
+  "psi_metrics": {
+    "source_pm25_t": 0.6536
+  },
+  "city_performance": {
+    "DEL": {
+      "avg_mae": 22.66,
+      "current_bias": -2.79
+    },
+    "AGR": {
+      "avg_mae": 34.51,
+      "current_bias": -13.23
+    },
+    "KNP": {
+      "avg_mae": 29.12,
+      "current_bias": -7.43
+    },
+    "LKO": {
+      "avg_mae": 29.55,
+      "current_bias": -10.3
+    },
+    "VAR": {
+      "avg_mae": 24.72,
+      "current_bias": -14.41
+    },
+    "PAT": {
+      "avg_mae": 24.46,
+      "current_bias": -10.93
+    },
+    "KOL": {
+      "avg_mae": 22.63,
+      "current_bias": -9.54
+    },
+    "PUN": {
+      "avg_mae": 8.99,
+      "current_bias": -3.89
+    },
+    "NSK": {
+      "avg_mae": 5.96,
+      "current_bias": -0.71
+    },
+    "CSN": {
+      "avg_mae": 6.1,
+      "current_bias": -1.41
+    },
+    "NAG": {
+      "avg_mae": 10.42,
+      "current_bias": -0.3
+    },
+    "BHO": {
+      "avg_mae": 7.43,
+      "current_bias": -2.17
+    },
+    "IND": {
+      "avg_mae": 7.04,
+      "current_bias": -2.45
+    },
+    "AHM": {
+      "avg_mae": 4.82,
+      "current_bias": -2.2
+    },
+    "BOM": {
+      "avg_mae": 9.34,
+      "current_bias": -3.63
+    },
+    "SUR": {
+      "avg_mae": 11.26,
+      "current_bias": -5.17
+    },
+    "HYD": {
+      "avg_mae": 4.11,
+      "current_bias": 0.06
+    },
+    "BLR": {
+      "avg_mae": 6.39,
+      "current_bias": 0.55
+    },
+    "MAA": {
+      "avg_mae": 3.85,
+      "current_bias": -0.11
+    },
+    "JAI": {
+      "avg_mae": 9.5,
+      "current_bias": 0.67
+    }
+  },
+  "calibration_status": {
+    "updated_at": "2026-11-18T06:40:06.898556+05:30",
+    "alpha": 0.15,
+    "max_clamp": 25.0
+  }
+}

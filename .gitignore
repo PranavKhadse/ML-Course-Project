@@ -1,0 +1,21 @@
+.agents
+.archify
+.claude
+brag-output
+
+# Python runtime
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# HTTP caches
+.cache*.sqlite*
+
+# Large model files
+*.pkl
+!data/models/*.pkl
+*.h5
+*.pt
+*.pth
+.idea/
+web_app/dist/
